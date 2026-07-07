@@ -4,7 +4,7 @@ _____________
 
 - ### Network Models: TCP/IP vs OSI.
 
-![[Captura de pantalla 2026-07-02 183036.png]]
+<img width="970" height="572" alt="Captura de pantalla 2026-07-02 183036" src="https://github.com/user-attachments/assets/3cbbf64f-ca39-4c93-88bc-c2969f3d09c1" />
 
   - ### Encapsulation:
 
@@ -34,7 +34,7 @@ As data drops through each layer, it changes its technical name (**PDU**) becaus
     
     - **The Mark:** Converts the entire wrapped package into **1s and 0s** to be pushed over the wire or through the air.
 
-![[Captura de pantalla 2026-07-02 183239.png]]
+<img width="1174" height="651" alt="Captura de pantalla 2026-07-02 183239" src="https://github.com/user-attachments/assets/a07f3351-51ad-41e4-8cdf-b71cc9a351ea" />
 
 - ### Network Types:
 
